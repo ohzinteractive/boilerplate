@@ -51,7 +51,7 @@
   "dependencies": {
     "@tweakpane/plugin-essentials": "^0.2.1",
     "ohzi-components": "4.2.1",
-    "ohzi-core": "15.2.0",
+    "ohzi-core": "15.2.1",
     "pit-js": "5.1.2",
     "tweakpane": "^4.0.4"
   },
