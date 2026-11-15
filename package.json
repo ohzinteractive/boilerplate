@@ -2,7 +2,7 @@
   "name": "ohzi-boilerplate",
   "description": "OHZI Boilerplate.",
   "author": "OHZI Interactive Studio",
-  "version": "15.1.0",
+  "version": "15.2.0",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -49,9 +49,9 @@
   },
   "dependencies": {
     "@tweakpane/plugin-essentials": "^0.2.1",
-    "ohzi-components": "4.2.0",
-    "ohzi-core": "15.1.0",
-    "pit-js": "5.1.0",
+    "ohzi-components": "4.2.1",
+    "ohzi-core": "15.2.0",
+    "pit-js": "5.1.2",
     "tweakpane": "^4.0.4"
   },
   "devDependencies": {
