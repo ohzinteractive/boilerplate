@@ -2,7 +2,7 @@
   "name": "ohzi-boilerplate",
   "description": "OHZI Boilerplate.",
   "author": "OHZI Interactive Studio",
-  "version": "15.2.0",
+  "version": "15.2.1",
   "license": "MIT",
   "type": "module",
   "scripts": {
