@@ -116,17 +116,17 @@ export class DevBridgeController
 
         if (keyboard)
         {
-          target.dispatchEvent(new KeyboardEvent(type, init as KeyboardEventInit));
+          target.dispatchEvent(new KeyboardEvent(type, init));
           return;
         }
 
         if (type === 'wheel')
         {
-          target.dispatchEvent(new WheelEvent(type, init as WheelEventInit));
+          target.dispatchEvent(new WheelEvent(type, init));
           return;
         }
 
-        target.dispatchEvent(new MouseEvent(type, init as MouseEventInit));
+        target.dispatchEvent(new MouseEvent(type, init));
       },
       (ms) => new Promise<void>((resolve) => window.setTimeout(resolve, ms)),
       (x, y, space) =>
